@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>FutureYou AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>FutureYou AI</h1>
+
+    <p>Discover Your Future Using AI</p>
+
+    <form action="/predict" method="POST">
+
+        <label>Creativity Level (1-10)</label>
+        <input type="number" name="creativity" required>
+
+        <label>Leadership Skill (1-10)</label>
+        <input type="number" name="leadership" required>
+
+        <label>Stress Tolerance (1-10)</label>
+        <input type="number" name="stress" required>
+
+        <label>Coding Interest (1-10)</label>
+        <input type="number" name="coding" required>
+
+        <label>Communication Skill (1-10)</label>
+        <input type="number" name="communication" required>
+
+        <button type="submit">Analyze Personality</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>FutureYou AI Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>FutureYou AI Analysis</h1>
+
+    <div class="result-card">
+        <h2>Recommended Career</h2>
+        <p class="prediction">{{ prediction }}</p>
+    </div>
+
+    <div class="result-card">
+        <h2>Personality Summary</h2>
+        <p>Creative and technology-oriented personality with leadership potential.</p>
+    </div>
+
+    <div class="result-card">
+        <h2>Burnout Risk</h2>
+        <p>Medium</p>
+    </div>
+
+    <div class="result-card">
+        <h2>AI Confidence Score</h2>
+        <p>92%</p>
+    </div>
+
+</div>
+
+</body>
+</html>
